@@ -1,39 +1,39 @@
-¡Bienvenido a la wiki del proyecto del sistema de la DGT de SwBuilders!
+**¡Bienvenido a la wiki del proyecto del sistema de la DGT de SwBuilders!**
 
 # SwBuilders
 
-## Enlace a nuestro Google Sites: https://sites.google.com/site/swbuildersiso/
+**Enlace a nuestro Google Sites:** [SwBuilerds Site ](https://sites.google.com/site/swbuildersiso/)
 
-## Enlace a nuestro Google Groups: https://groups.google.com/forum/#!forum/swbuildersiso2
+**Enlace a nuestro Google Groups:** [SwBuilers Groups](https://groups.google.com/forum/#!forum/swbuildersiso2)
 
-## Personal de la empresa: https://sites.google.com/site/swbuildersiso/nuestra-empresa/personal
+**Personal de la empresa:** [Personal](https://sites.google.com/site/swbuildersiso/nuestra-empresa/personal)
 
-## Departamentos: https://sites.google.com/site/swbuildersiso/nuestra-empresa/departamentos
+**Departamentos:** [Departamentos](https://sites.google.com/site/swbuildersiso/nuestra-empresa/departamentos)
 
-## Inversión inicial y aprovisionamiento: https://sites.google.com/site/swbuildersiso/nuestra-empresa/inversion-inicial
+**Inversión inicial y aprovisionamiento:** [Inversión](https://sites.google.com/site/swbuildersiso/nuestra-empresa/inversion-inicial)
 
-## Costes mensuales: https://sites.google.com/site/swbuildersiso/nuestra-empresa/costes-mensuales
+**Costes mensuales:** [Costes](https://sites.google.com/site/swbuildersiso/nuestra-empresa/costes-mensuales)
 
-## Horarios: https://sites.google.com/site/swbuildersiso/-quienes-somos/contactos
+**Horarios:** [Horarios](https://sites.google.com/site/swbuildersiso/-quienes-somos/contactos)
 
-## Modelo de procesos: https://sites.google.com/site/swbuildersiso/procesos/modelo-de-procesos
+**Modelo de procesos:** [Procesos](https://sites.google.com/site/swbuildersiso/procesos/modelo-de-procesos)
 
-## Modelo de Ciclo de vida: https://sites.google.com/site/swbuildersiso/procesos/modelo-de-ciclo-de-vida
+**Modelo de Ciclo de vida:** [Ciclo de vida](https://sites.google.com/site/swbuildersiso/procesos/modelo-de-ciclo-de-vida)
 
-## Metodología de desarrollo: https://sites.google.com/site/swbuildersiso/procesos/metodologia-de-desarrollo
+**Metodología de desarrollo:** [Desarrollo](https://sites.google.com/site/swbuildersiso/procesos/metodologia-de-desarrollo)
 
-## Política de calidad: https://sites.google.com/site/swbuildersiso/politica-de-calidad/calidad-del-producto
+**Política de calidad:** [Calidad](https://sites.google.com/site/swbuildersiso/politica-de-calidad/calidad-del-producto)
 
-## Proyectos: https://sites.google.com/site/swbuildersiso/proyectos/repositorio-github
+**Proyectos:** [Proyectos](https://sites.google.com/site/swbuildersiso/proyectos/repositorio-github)
 
-## Contacta: https://sites.google.com/site/swbuildersiso/-quienes-somos/contactos
+**Contacta con nosotros:** [Contacta](https://sites.google.com/site/swbuildersiso/-quienes-somos/contactos)
 
-## Trabaja con nosotros: https://sites.google.com/site/swbuildersiso/-quienes-somos/trabaja-con-nosotros
+**Trabaja con nosotros:** [Trabajo](https://sites.google.com/site/swbuildersiso/-quienes-somos/trabaja-con-nosotros)
 
 # Proyecto
 
 ## Actas
-Puedes acceder a todas las actas de las reuniones: https://github.com/OscarPerez1992/Swbuilders_proyect/tree/master/Actas
+Puedes acceder a todas las actas de las reuniones: [Actas](https://github.com/OscarPerez1992/Swbuilders_proyect/tree/master/Actas) 
 
 ## Requisitos
 Funcionales:
