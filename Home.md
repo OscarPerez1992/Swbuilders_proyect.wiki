@@ -37,25 +37,33 @@ Puedes acceder a todas las actas de las reuniones: [Actas](https://github.com/Os
 
 ## Requisitos
 Funcionales:
+
 No funcionales:
 
 ## Casos de uso
 Relación de los requisitos funcionales con casos de uso:
+
 Diagramas de casos de uso:
 
 ## Plan de iteraciones
 Iteraciones:
+
 Estimación de horas:
+
 Estimación de agenda:
 
 ## Estimación de costes del proyecto
 Costes de personal:
+
 Costes de infraestructura:
 
 ## Diseño
 Descripción de los casos de uso:
+
 Diagramas de Casos de Uso:
+
 Diagramas de Clases de Análisis:
+
 Diagramas de Clases de Diseño:
 
 
