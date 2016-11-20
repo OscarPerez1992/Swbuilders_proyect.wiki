@@ -36,35 +36,26 @@
 Puedes acceder a todas las actas de las reuniones: [Actas](https://github.com/OscarPerez1992/Swbuilders_proyect/tree/master/Actas) 
 
 ## Requisitos
-Funcionales:
-
+Funcionales:<br />
 No funcionales:
 
 ## Casos de uso
-Relación de los requisitos funcionales con casos de uso:
-
+Relación de los requisitos funcionales con casos de uso:<br />
 Diagramas de casos de uso:
 
 ## Plan de iteraciones
-Iteraciones:
-
-Estimación de horas:
-
+Iteraciones:<br />
+Estimación de horas:<br />
 Estimación de agenda:
 
 ## Estimación de costes del proyecto
-Costes de personal:
-
+Costes de personal:<br />
 Costes de infraestructura:
 
 ## Diseño
-Descripción de los casos de uso:
-
-Diagramas de Casos de Uso:
-
-Diagramas de Clases de Análisis:
-
+Descripción de los casos de uso:<br />
+Diagramas de Casos de Uso:<br />
+Diagramas de Clases de Análisis:<br />
 Diagramas de Clases de Diseño:
-
 
 
