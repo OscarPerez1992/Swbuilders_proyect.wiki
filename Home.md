@@ -58,3 +58,5 @@ Diagramas de Clases de Análisis:<br />
 Diagramas de Clases de Diseño:
 
 
+## Gestión de la configuración
+En este documento tienes acceso a nuestro Plan de Gestión de Configuración: https://drive.google.com/open?id=0B3NNHv7Er27mM0J4cU01ZVhfTmc
