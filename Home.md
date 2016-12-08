@@ -54,10 +54,8 @@ https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/SwBuilders/Docu
 https://sites.google.com/site/swbuildersiso/nuestra-empresa/costes-mensuales
 
 ## Diseño
-Descripción de los casos de uso:<br />
-Diagramas de Casos de Uso:<br />
-Diagramas de Clases de Análisis:<br />
-Diagramas de Clases de Diseño:
+Enlace al archivo de Visual Paradigm
+https://drive.google.com/open?id=0B3NNHv7Er27maE44M1ZiVmxqa0k
 
 
 ## Gestión de la configuración
