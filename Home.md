@@ -54,7 +54,7 @@ https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/SwBuilders/Docu
 https://sites.google.com/site/swbuildersiso/nuestra-empresa/costes-mensuales
 
 ## Diseño
-Enlace al archivo de Visual Paradigm
+Enlace al archivo de Visual Paradigm: 
 https://drive.google.com/open?id=0B3NNHv7Er27maE44M1ZiVmxqa0k
 
 
