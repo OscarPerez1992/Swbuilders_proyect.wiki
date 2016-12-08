@@ -36,11 +36,10 @@
 Puedes acceder a todas las actas de las reuniones: [Actas](https://github.com/OscarPerez1992/Swbuilders_proyect/tree/master/SwBuilders/Actas) 
 
 ## Requisitos
-Funcionales:<br />
-No funcionales:
+
 
 ## Casos de uso
-Relación de los requisitos funcionales con casos de uso:<br />
+
 
 ## Plan de iteraciones
 Iteraciones:<br />
