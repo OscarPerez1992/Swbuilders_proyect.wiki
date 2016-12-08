@@ -2,9 +2,9 @@
 
 # SwBuilders
 
-**Enlace a nuestro Google Sites:** [SwBuilerds Site ](https://sites.google.com/site/swbuildersiso/)
+**Enlace a nuestro Google Sites:** [SwBuilders Site ](https://sites.google.com/site/swbuildersiso/)
 
-**Enlace a nuestro Google Groups:** [SwBuilers Groups](https://groups.google.com/forum/#!forum/swbuildersiso2)
+**Enlace a nuestro Google Groups:** [SwBuilders Groups](https://groups.google.com/forum/#!forum/swbuildersiso2)
 
 **Personal de la empresa:** [Personal](https://sites.google.com/site/swbuildersiso/nuestra-empresa/personal)
 
