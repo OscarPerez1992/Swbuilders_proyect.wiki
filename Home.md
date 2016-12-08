@@ -36,7 +36,7 @@
 https://drive.google.com/open?id=0B538gtE2dXNIWGp6TGRSTm5NTDg
 
 ## Actas
-Puedes acceder a todas las actas de las reuniones: [Actas](https://github.com/OscarPerez1992/Swbuilders_proyect/tree/master/SwBuilders/Actas) 
+Puedes acceder a todas las actas de las reuniones: [Actas](https://github.com/OscarPerez1992/Swbuilders_proyect/tree/master/Actas) 
 
 ## Requisitos
 https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/Requisitos/RequisitosUsuario.pdf
