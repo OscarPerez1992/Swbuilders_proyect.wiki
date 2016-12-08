@@ -39,12 +39,13 @@ https://drive.google.com/open?id=0B538gtE2dXNIWGp6TGRSTm5NTDg
 Puedes acceder a todas las actas de las reuniones: [Actas](https://github.com/OscarPerez1992/Swbuilders_proyect/tree/master/SwBuilders/Actas) 
 
 ## Requisitos
-
+https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/Requisitos/RequisitosUsuario.pdf
 
 ## Casos de uso
+https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/CasosDeUso/CasosDeUso.pdf
 
 ## Diagrama de clases de análisis
-
+https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/diagrama%20de%20clases%20de%20analisis/Diagramas%20de%20clases%20de%20an%C3%A1lisis.pdf
 
 ## Diagrama de clases de diseño
 
