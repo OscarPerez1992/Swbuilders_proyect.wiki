@@ -48,7 +48,7 @@ Estimación de horas:<br />
 Estimación de agenda:
 
 ## Estimación de costes del proyecto
-Swbuilders_proyect/SwBuilders/Documentacion/Costes/Estimacion costes.pdf
+https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/SwBuilders/Documentacion/Costes/Estimacion%20costes.pdf
 
 ## Coste mensual
 https://sites.google.com/site/swbuildersiso/nuestra-empresa/costes-mensuales
