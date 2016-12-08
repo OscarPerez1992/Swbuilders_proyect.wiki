@@ -59,4 +59,7 @@ Diagramas de Clases de Diseño:
 
 
 ## Gestión de la configuración
-En este documento tienes acceso a nuestro Plan de Gestión de Configuración: https://drive.google.com/open?id=0B3NNHv7Er27mM0J4cU01ZVhfTmc
+En este enlace tienes acceso a nuestro Plan de Gestión de Configuración: https://drive.google.com/open?id=0B3NNHv7Er27mM0J4cU01ZVhfTmc
+
+## Calidad del producto
+En este enlace tienes acceso a nuestra política de calidad del producto software: https://drive.google.com/open?id=0B538gtE2dXNIS2c5TjdTYU9zeWM
