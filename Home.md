@@ -43,6 +43,11 @@ Puedes acceder a todas las actas de las reuniones: [Actas](https://github.com/Os
 
 ## Casos de uso
 
+## Diagrama de clases de análisis
+
+
+## Diagrama de clases de diseño
+
 
 ## Plan de iteraciones
 Iteraciones:<br />
