@@ -54,10 +54,8 @@ https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/d
 ## Diagrama de clases de diseño
 https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/diagrama%20de%20clases%20de%20dise%C3%B1o/Diagrama%20de%20clases%20de%20dise%C3%B1o.pdf
 
-## Plan de iteraciones
-Iteraciones:<br />
-Estimación de horas:<br />
-Estimación de agenda:
+## Estimacion de agenda y horas
+https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/EstimacionHoras/EstimacionHoras.pdf
 
 ## Estimación de costes del proyecto
 https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/SwBuilders/Documentacion/Costes/Estimacion%20costes.pdf
