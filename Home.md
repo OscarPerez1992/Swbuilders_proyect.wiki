@@ -48,7 +48,7 @@ Estimación de horas:<br />
 Estimación de agenda:
 
 ## Estimación de costes del proyecto
-https://sites.google.com/site/swbuildersiso/proyecto-dgt/planificacion-de-costes-del-proyecto
+Swbuilders_proyect/SwBuilders/Documentacion/Costes/Estimacion costes.pdf
 
 ## Coste mensual
 https://sites.google.com/site/swbuildersiso/nuestra-empresa/costes-mensuales
