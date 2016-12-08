@@ -41,6 +41,10 @@ Puedes acceder a todas las actas de las reuniones: [Actas](https://github.com/Os
 ## Requisitos
 https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/Requisitos/RequisitosUsuario.pdf
 
+## Análisis y Diseño del proyecto
+Enlace al archivo de Visual Paradigm: 
+https://drive.google.com/open?id=0B3NNHv7Er27maE44M1ZiVmxqa0k
+
 ## Casos de uso
 https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/CasosDeUso/CasosDeUso.pdf
 
@@ -60,11 +64,6 @@ https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/SwBuilders/Docu
 
 ## Coste mensual
 https://sites.google.com/site/swbuildersiso/nuestra-empresa/costes-mensuales
-
-## Diseño
-Enlace al archivo de Visual Paradigm: 
-https://drive.google.com/open?id=0B3NNHv7Er27maE44M1ZiVmxqa0k
-
 
 ## Gestión de la configuración
 En este enlace tienes acceso a nuestro Plan de Gestión de Configuración: https://drive.google.com/open?id=0B3NNHv7Er27mM0J4cU01ZVhfTmc
