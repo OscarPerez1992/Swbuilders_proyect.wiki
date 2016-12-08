@@ -48,8 +48,10 @@ Estimación de horas:<br />
 Estimación de agenda:
 
 ## Estimación de costes del proyecto
-Costes de personal:<br />
-Costes de infraestructura:
+https://sites.google.com/site/swbuildersiso/proyecto-dgt/planificacion-de-costes-del-proyecto
+
+## Coste mensual
+https://sites.google.com/site/swbuildersiso/nuestra-empresa/costes-mensuales
 
 ## Diseño
 Descripción de los casos de uso:<br />
