@@ -52,7 +52,7 @@ https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/C
 https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/diagrama%20de%20clases%20de%20analisis/Diagramas%20de%20clases%20de%20an%C3%A1lisis.pdf
 
 ## Diagrama de clases de diseño
-
+https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/diagrama%20de%20clases%20de%20dise%C3%B1o/Diagrama%20de%20clases%20de%20dise%C3%B1o.pdf
 
 ## Plan de iteraciones
 Iteraciones:<br />
