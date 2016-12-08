@@ -33,7 +33,7 @@
 # Proyecto
 
 ## Actas
-Puedes acceder a todas las actas de las reuniones: [Actas](https://github.com/OscarPerez1992/Swbuilders_proyect/tree/master/Actas) 
+Puedes acceder a todas las actas de las reuniones: [Actas](https://github.com/OscarPerez1992/Swbuilders_proyect/tree/master/SwBuilders/Actas) 
 
 ## Requisitos
 Funcionales:<br />
