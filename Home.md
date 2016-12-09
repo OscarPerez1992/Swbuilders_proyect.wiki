@@ -33,7 +33,7 @@
 # Proyecto
 
 ## Recopilación del proyecto 
-Documento que contiene toda la [Recopilación del proyecto](https://drive.google.com/open?id=0B538gtE2dXNIWGp6TGRSTm5NTDg)
+Documento que contiene toda la [Recopilación del proyecto](https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/Recopilaciondelproyecto.pdf)
 
 ## Actas
 Puedes acceder a todas las actas de las reuniones: [Actas](https://github.com/OscarPerez1992/Swbuilders_proyect/tree/master/Actas) 
@@ -64,7 +64,7 @@ Documento con el [Coste mensual](https://sites.google.com/site/swbuildersiso/nue
 durante el proyecto
 
 ## Gestión de la configuración
-Documento sobre nuestro [Plan de Gestión de Configuración](https://drive.google.com/open?id=0B3NNHv7Er27mM0J4cU01ZVhfTmc)
+Documento sobre nuestro [Plan de Gestión de Configuración](https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/Gestion%20de%20la%20configuracion/Gestion%20de%20la%20configuracio%C2%81n.pdf)
 
 ## Versiones
 Documento referente a las [Versiones] (https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/Gestion%20de%20la%20configuracion/versiones.pdf)
