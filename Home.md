@@ -57,7 +57,7 @@ Documento con los [Diagramas de clases de diseño](https://github.com/OscarPerez
 Documento con la [Estimación de agenda y horas](https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/EstimacionHoras/EstimacionHoras.pdf)
 
 ## Estimación de costes del proyecto
-Documento con la [Estimación de costes del proyecto](https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/SwBuilders/Documentacion/Costes/Estimacion%20costes.pdf)
+Documento con la [Estimación de costes del proyecto](https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/Costes/EstimacionCostes.pdf)
 
 ## Coste mensual
 Documento con el [Coste mensual](https://sites.google.com/site/swbuildersiso/nuestra-empresa/costes-mensuales)
