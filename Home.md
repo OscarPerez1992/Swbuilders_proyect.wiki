@@ -42,29 +42,29 @@ Puedes acceder a todas las actas de las reuniones: [Actas](https://github.com/Os
 Documento con los [Requisitos de usuario](https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/Requisitos/RequisitosUsuario.pdf)
 
 ## Análisis y Diseño del proyecto
-Enlace al archivo de Visual Paradigm: 
-https://drive.google.com/open?id=0B3NNHv7Er27maE44M1ZiVmxqa0k
+Enlace al archivo de Visual Paradigm: [Visual](https://drive.google.com/open?id=0B3NNHv7Er27maE44M1ZiVmxqa0k)
 
 ## Casos de uso
-https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/CasosDeUso/CasosDeUso.pdf
+Documento con los [Casos de Uso](https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/CasosDeUso/CasosDeUso.pdf)
 
 ## Diagrama de clases de análisis
-https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/diagrama%20de%20clases%20de%20analisis/Diagramas%20de%20clases%20de%20an%C3%A1lisis.pdf
+Documento con los [Diagramas de clases de análisis](https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/diagrama%20de%20clases%20de%20analisis/Diagramas%20de%20clases%20de%20an%C3%A1lisis.pdf)
 
 ## Diagrama de clases de diseño
-https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/diagrama%20de%20clases%20de%20dise%C3%B1o/Diagrama%20de%20clases%20de%20dise%C3%B1o.pdf
+Documento con los [Diagramas de clases de diseño](https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/diagrama%20de%20clases%20de%20dise%C3%B1o/Diagrama%20de%20clases%20de%20dise%C3%B1o.pdf)
 
-## Estimacion de agenda y horas
-https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/EstimacionHoras/EstimacionHoras.pdf
+## Estimación de agenda y horas
+Documento con la [Estimación de agenda y horas](https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/EstimacionHoras/EstimacionHoras.pdf)
 
 ## Estimación de costes del proyecto
-https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/SwBuilders/Documentacion/Costes/Estimacion%20costes.pdf
+Documento con la [Estimación de costes del proyecto](https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/SwBuilders/Documentacion/Costes/Estimacion%20costes.pdf)
 
 ## Coste mensual
-https://sites.google.com/site/swbuildersiso/nuestra-empresa/costes-mensuales
+Documento con el [Coste mensual](https://sites.google.com/site/swbuildersiso/nuestra-empresa/costes-mensuales)
+durante el proyecto
 
 ## Gestión de la configuración
-En este enlace tienes acceso a nuestro Plan de Gestión de Configuración: https://drive.google.com/open?id=0B3NNHv7Er27mM0J4cU01ZVhfTmc
+Documento sobre nuestro [Plan de Gestión de Configuración](https://drive.google.com/open?id=0B3NNHv7Er27mM0J4cU01ZVhfTmc)
 
 ## Calidad del producto
-En este enlace tienes acceso a nuestra política de calidad del producto software: https://drive.google.com/open?id=0B538gtE2dXNIS2c5TjdTYU9zeWM
+Documento con nuestra [Política de calidad del producto software](https://drive.google.com/open?id=0B538gtE2dXNIS2c5TjdTYU9zeWM)
