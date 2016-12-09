@@ -66,5 +66,8 @@ durante el proyecto
 ## Gestión de la configuración
 Documento sobre nuestro [Plan de Gestión de Configuración](https://drive.google.com/open?id=0B3NNHv7Er27mM0J4cU01ZVhfTmc)
 
+## Versiones
+Documento referente a las [Versiones] (https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/Gestion%20de%20la%20configuracion/versiones.pdf)
+
 ## Calidad del producto
 Documento con nuestra [Política de calidad del producto software](https://drive.google.com/open?id=0B538gtE2dXNIS2c5TjdTYU9zeWM)
