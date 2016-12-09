@@ -32,14 +32,14 @@
 
 # Proyecto
 
-## Resumen del proyecto 
-[Recopilación del proyecto](https://drive.google.com/open?id=0B538gtE2dXNIWGp6TGRSTm5NTDg)
+## Recopilación del proyecto 
+Documento que contiene toda la [Recopilación del proyecto](https://drive.google.com/open?id=0B538gtE2dXNIWGp6TGRSTm5NTDg)
 
 ## Actas
 Puedes acceder a todas las actas de las reuniones: [Actas](https://github.com/OscarPerez1992/Swbuilders_proyect/tree/master/Actas) 
 
 ## Requisitos
-https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/Requisitos/RequisitosUsuario.pdf
+Documento con los [Requisitos de usuario](https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/Requisitos/RequisitosUsuario.pdf)
 
 ## Análisis y Diseño del proyecto
 Enlace al archivo de Visual Paradigm: 
