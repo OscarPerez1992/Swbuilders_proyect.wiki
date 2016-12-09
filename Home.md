@@ -42,7 +42,7 @@ Puedes acceder a todas las actas de las reuniones: [Actas](https://github.com/Os
 Documento con los [Requisitos de usuario](https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/Requisitos/RequisitosUsuario.pdf)
 
 ## Análisis y Diseño del proyecto
-Enlace al archivo de Visual Paradigm: [Visual](https://drive.google.com/open?id=0B3NNHv7Er27maE44M1ZiVmxqa0k)
+Enlace al archivo de Visual Paradigm: [Visual](https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/SWBuilder.vpp)
 
 ## Casos de uso
 Documento con los [Casos de Uso](https://github.com/OscarPerez1992/Swbuilders_proyect/blob/master/Documentacion/CasosDeUso/CasosDeUso.pdf)
